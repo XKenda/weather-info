@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>{{title}}</title>
+</head>
+<body>
+    {{>Header}}
+
+    <div class="main-con">
+    <form class="form-con">
+        <input id="address" type="text" placeholder="Enter Address" required >
+        <input type="submit" class="submit-btn">
+    </form>
+    <p class="loading"></p>
+    <p class="error"></p>
+    <p class="location"></p>
+    <p class="name"></p>
+    <div class="condition">
+        <p class="condition-text"></p>
+    </div>
+    <p class="temp"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
